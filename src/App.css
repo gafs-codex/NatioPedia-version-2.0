@@ -101,26 +101,34 @@ h3 {
 
 .country-box {
   margin-top: 30px;
-  padding: 0px 30px;
+  padding: 30px 30px;
 }
 
 .country-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 40px;
 }
 
 .country-card {
-  border: 2px solid green;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  overflow: hidden;
 }
+
+.country-card:hover img {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
 
 .country-card img {
   width: 100%;
   height: 400px;
   margin-bottom: 24px;
+  transition: transform 0.3s ease;
+  opacity: 1.0;
 }
 
 .country-card span {
@@ -143,6 +151,21 @@ h3 {
   width: 70%;
   margin-bottom: 24px;
 }
+
+.country-card .read-link {
+  text-decoration: none;
+  font-size: 14px;
+  border-bottom: 0.05rem solid black;
+  color: rgb(97, 95, 95);
+  padding-bottom: 8px;
+}
+
+.country-card:hover .read-link {
+  border-bottom: 0.1rem solid black;
+  transition: transform 0.8s ease-in;
+  color: black;
+}
+
 
 /* RESPONSIVE DESIGN FOR MOBILE */
 @media (max-width: 480px) {

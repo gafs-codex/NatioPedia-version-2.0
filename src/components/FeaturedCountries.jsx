@@ -36,7 +36,7 @@ function FeaturedCountries() {
             <span>{country.region}</span>
             <h2>{country.name.common}</h2>
             <p>Captial of {country.capital?.[0] || "N/A"}, with population of {country.population.toLocaleString()}</p>
-            <Link>READ FULL ENTRY</Link>
+            <Link className="read-link" >READ FULL ENTRY</Link>
         </div>
     })
 
