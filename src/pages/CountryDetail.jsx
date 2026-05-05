@@ -1,4 +1,4 @@
-import { data, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import { useState, useEffect } from "react";
 
 function CountryDetail() {
@@ -42,7 +42,7 @@ function CountryDetail() {
     if (loading) return <p>Loading...</p>
 
     return (
-        <div>
+        <div className="detail-box">
             <header className="detail-header">
                 <div className="detail-info">
                     <span className="region">FOLIO {country.cca3} - {country.region} / {country.subregion}</span>
@@ -104,13 +104,13 @@ function CountryDetail() {
 
             <article className="chapter-one">
                 <div className="title">
-                    <span>Chapter one</span>
-
-                    <h1>History</h1>
+                    <h2>History and culture</h2>
                 </div>
 
-                <div className="history">
-                    <p>{history}</p>
+                <div className="content">
+                    <p className="history">{history}</p>
+                    <p className="summary">{summary}</p>
+                    <p className="culture">{culture}</p>
                 </div>
             </article>
         </div>
