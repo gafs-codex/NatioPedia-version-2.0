@@ -7,6 +7,13 @@ function Home() {
     const [search, setSearch] = useState("");
     const [filtered, setFiltered] = useState([]);
 
+    useEffect(() => {
+        const url = `https://restcountries.com/v3.1/all?fields=name,flags,region,population,capital,cca3`;
+        fetch(url)
+            .then(response => response.json())
+            .then(data => setCountries(data))
+    }, [])
+
 
     useEffect(() => {
         if (search === "") {
@@ -20,13 +27,13 @@ function Home() {
         }
     }, [search, countries])
 
-    const countryData = countries.filter((country) => {
+    const countryData = filtered.map((country) => {
         return <div key={country.cca3} className="country-card">
             <img src={country.name.common === "Afghanistan" ? Afghanistan : country.flags.png} alt={country.name.common} />
             <span>{country.region}</span>
             <h2>{country.name.common}</h2>
             <p>Captial of {country.capital?.[0] || "N/A"}, with population of {country.population.toLocaleString()}</p>
-            <Link className="read-link">READ FULL ENTRY</Link>
+            <Link className="read-link" to="" >READ FULL ENTRY</Link>
         </div>
     })
     return (
@@ -44,7 +51,7 @@ function Home() {
 
 
             <div className="country-box">
-                {search && countryData}
+                {search && <div className="country-container">{countryData}</div>}
                 {!search && <FeaturedCountries key={countries.map(country => country.cca3)} />}
             </div>
         </div>
