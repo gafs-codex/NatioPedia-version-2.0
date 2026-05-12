@@ -9,7 +9,7 @@ function Navbar() {
             <div className="link-container">
                 <NavLink className="link" to="/">Home</NavLink>
                 <NavLink className="link" to="/about" >About</NavLink>
-                <NavLink className="link">Collection</NavLink>
+                <NavLink className="link" to="/collections">Collection</NavLink>
                 <img className="hamburger" src={Hamburger} alt="hamburger image" />
             </div>
         </nav>
