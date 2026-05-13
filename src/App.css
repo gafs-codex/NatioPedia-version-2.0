@@ -275,86 +275,128 @@ h6 {
 
 
 .about {
-    padding: 60px 40px;
-    max-width: 1100px;
-    margin: 0 auto;
+  padding: 60px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 .about-header {
-    text-align: center;
-    margin-bottom: 60px;
+  text-align: center;
+  margin-bottom: 60px;
 }
 
 .about-header span {
-    font-size: 14px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
 }
 
 .about-header h1 {
-    font-size: 48px;
-    margin: 10px 0;
+  font-size: 48px;
+  margin: 10px 0;
 }
 
 .about-header p {
-    font-size: 18px;
-    max-width: 600px;
-    margin: 0 auto;
-    line-height: 1.6;
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
 }
 
 .about-section {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-    margin-bottom: 60px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-bottom: 60px;
 }
 
 .about-card {
-    padding: 30px;
-    border: 1px solid rgba(0,0,0,0.1);
-    border-radius: 10px;
+  padding: 30px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
 }
 
 .about-card h2 {
-    font-size: 20px;
-    margin-bottom: 15px;
+  font-size: 20px;
+  margin-bottom: 15px;
 }
 
-.about-card p, .about-card ul {
-    font-size: 15px;
-    line-height: 1.8;
-    color: #444;
+.about-card p,
+.about-card ul {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
 }
 
 .about-card ul {
-    padding-left: 20px;
+  padding-left: 20px;
 }
 
 .about-developer {
-    text-align: center;
-    padding: 40px;
-    border-top: 1px solid rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 40px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
 }
 
 .about-developer h2 {
-    font-size: 24px;
-    margin-bottom: 15px;
+  font-size: 24px;
+  margin-bottom: 15px;
 }
 
 .about-developer p {
-    font-size: 16px;
-    line-height: 1.8;
-    margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 20px;
 }
 
 .about-developer a {
-    text-decoration: none;
-    background-color: #16171D;
-    color: white;
-    padding: 10px 25px;
-    border-radius: 6px;
-    font-size: 14px;
+  text-decoration: none;
+  background-color: #16171D;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.region-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding: 0px 32px;
+  margin-top: 20px;
+}
+
+.region-card {
+  border: 2px solid black;
+  height: 500px;
+  padding: 0px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.region-card img {
+  height: 350px;
+  width: 100%;
+}
+
+.region-card .region-head {
+  padding: 10px;
+}
+
+.reg-p {
+  text-align: center;
+  font-size: 20px;
+}
+
+.collect-header {
+  margin-top: 20px;
+  font-size: 48px;
+}
+
+.collect-header span {
+  font-weight: 100;
 }
 
 /* Tablet */
@@ -373,7 +415,7 @@ h6 {
     .about-header h1 {
         font-size: 32px;
     } */
-/* } */ 
+/* } */
 
 
 
