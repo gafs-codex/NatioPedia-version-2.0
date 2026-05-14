@@ -22,15 +22,17 @@ function Regions() {
     const populatedData = countries.map((country, index) => {
         return <div key={country.cca3} className="populated-card">
             <div className="populated-detail">
-                <span>{index + 1}</span>
-                <h3>{country.name.common}</h3>
-                <p>Capital: {country.capital?.[0] || "NA"}</p>
-                <p>Population: {country.population.toLocaleString()}</p>
+
+                <div style={{ marginBottom: "35px" }}>
+                    <h3><span className="index">{index + 1}.</span>{country.name.common}</h3>
+                    <p>Capital: {country.capital?.[0] || "NA"}</p>
+                    <p>Population: {country.population.toLocaleString()}</p>
+                </div>
                 <Link to={`/country/${country.name.common}`} className="read-link">
                     READ FULL ENTRY
                 </Link>
             </div>
-            <div>
+            <div className="populated-image">
                 <img src={country.flags.png} alt={country.name.common} />
             </div>
         </div>

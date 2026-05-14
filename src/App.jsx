@@ -6,7 +6,7 @@ import Navbar from './components/Navbar'
 import CountryDetail from './pages/CountryDetail'
 import Collections from './pages/Collections'
 import Regions from './pages/Regions'
-// import Footer from './components/Footer'git 
+import Footer from './components/Footer'
 import './App.css'
 
 function App() {
@@ -23,7 +23,7 @@ function App() {
         <Route path='/collections/:regionName' element={<Regions />} />
       </Routes>
 
-      {/* <Footer /> */}
+      <Footer />
     </BrowserRouter>
   )
 }
