@@ -24,8 +24,10 @@ function Collections() {
     const regionData = selectedRegions.map((region) => {
         return <div key={region.name} className="region-card">
             <img src={region.image} alt="" />
-            <h1 className="region-head">{region.name}</h1>
-            <Link to="" />
+            <div style={{ padding: "20px" }}>
+                <h1 className="region-head">{region.name}</h1>
+                <Link className="read-link" to={`/collections/${region.name}`}>Explore</Link>
+            </div>
         </div>
     })
 

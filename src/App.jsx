@@ -5,6 +5,7 @@ import About from './pages/About'
 import Navbar from './components/Navbar'
 import CountryDetail from './pages/CountryDetail'
 import Collections from './pages/Collections'
+import Regions from './pages/Regions'
 // import Footer from './components/Footer'git 
 import './App.css'
 
@@ -16,9 +17,10 @@ function App() {
 
       <Routes>
         <Route path='/' element={<Home />} />
-        <Route path='/about' element={<About />} />
         <Route path='/collections' element={<Collections />} />
+        <Route path='/about' element={<About />} />
         <Route path='/country/:countryName' element={<CountryDetail />} />
+        <Route path='/collections/:regionName' element={<Regions />} />
       </Routes>
 
       {/* <Footer /> */}

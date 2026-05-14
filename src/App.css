@@ -368,7 +368,7 @@ h6 {
 
 .region-card {
   border: 2px solid black;
-  height: 500px;
+  height: auto;
   padding: 0px;
   border-radius: 10px;
   display: flex;
@@ -382,16 +382,18 @@ h6 {
 }
 
 .region-card .region-head {
-  padding: 10px;
+  /* padding: 10px; */
 }
 
 .reg-p {
   text-align: center;
-  font-size: 20px;
+  font-size: 28px;
+  width: 50%;
+  margin: 0 auto;
 }
 
 .collect-header {
-  margin-top: 20px;
+  margin-top: 30px;
   font-size: 48px;
 }
 
@@ -399,25 +401,103 @@ h6 {
   font-weight: 100;
 }
 
-/* Tablet */
-/* @media (max-width: 1024px) {
-    .about-section {
-        grid-template-columns: repeat(2, 1fr);
-    }
+.region-card .read-link {
+  text-decoration: none;
+  font-size: 18px;
+  border-bottom: 0.05rem solid black;
+  color: rgb(97, 95, 95);
+  padding-bottom: 8px;
+  padding-left: 0px;
 }
 
-/* Mobile */
-/* @media (max-width: 768px) {
-    .about-section {
-        grid-template-columns: repeat(1, 1fr);
-    } */
-/* 
-    .about-header h1 {
-        font-size: 32px;
-    } */
-/* } */
+.region-card:hover .read-link {
+  border-bottom: 0.1rem solid black;
+  transition: transform 0.8s ease-in;
+  color: black;
+}
 
+.region-detail {
+  padding: 0px 32px;
+}
 
+.region-detail .reg-head,
+.reg-par {
+  text-align: center;
+}
+
+.reg-head {
+  font-size: 48px;
+  margin-top: 20px;
+}
+
+.reg-par {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.populated-card {
+  background-color: inherit;
+  /* border-radius: 10px; */
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.populated-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.populated-card span {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.populated-card h3 {
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.populated-card p {
+  font-size: 14px;
+  color: #444;
+  margin: 3px 0;
+}
+
+.populated-card a {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.populated-detail {
+  border-right: 1px solid black;
+  border-left: 1px solid black;
+  border-bottom: 1px solid black;
+  padding: 0px 10px 10px 10px;
+}
+
+.populated-card .read-link {
+  text-decoration: none;
+  font-size: 18px;
+  border-bottom: 0.05rem solid black;
+  color: rgb(97, 95, 95);
+  padding-bottom: 8px;
+  padding-left: 0px;
+}
+
+.populated-card:hover .read-link {
+  border-bottom: 0.1rem solid black;
+  transition: transform 0.8s ease-in;
+  color: black;
+}
 
 /* RESPONSIVE DESIGN FOR MOBILE */
 @media (max-width: 480px) {
