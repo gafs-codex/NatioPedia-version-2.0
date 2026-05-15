@@ -438,6 +438,11 @@ h6 {
 .herg {
   padding: 20px;
 }
+
+.reg-bot {
+  margin-bottom: 35px;
+}
+
 .collection-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -663,7 +668,70 @@ h6 {
   .region-head {
     font-size: 24px;
   }
-  .herg{
+
+  .herg {
     padding: 10px;
   }
+
+  .populated-card {
+    background-color: inherit;
+    /* border-radius: 10px; */
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .reg-bot {
+    margin-bottom: 20px;
+  }
+
+  .populated-detail {
+    padding: 10px 10px 10px 10px;
+  }
+
+  .populated-image {
+    /* border: 2px solid red; */
+    width: 100%;
+  }
+
+  .populated-image img {
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .detail-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 48px 0px;
+    border-bottom: 1px solid black;
+  }
+
+  .section {
+    padding: 48px 0px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    gap: 32px;
+    border-bottom: 1px solid black;
+    text-align: center;
+    /* ✅ centers all text inside */
+  }
+
+  .section>div {
+    /* border: 2px solid black; */
+    width: 100%;
+    height: 50px;
+  }
+
+  .chapter-one {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
 }

@@ -23,7 +23,7 @@ function Regions() {
         return <div key={country.cca3} className="populated-card">
             <div className="populated-detail">
 
-                <div style={{ marginBottom: "35px" }}>
+                <div className="reg-bot">
                     <h3><span className="index">{index + 1}.</span>{country.name.common}</h3>
                     <p>Capital: {country.capital?.[0] || "NA"}</p>
                     <p>Population: {country.population.toLocaleString()}</p>
