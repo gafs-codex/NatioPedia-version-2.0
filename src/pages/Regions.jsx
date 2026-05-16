@@ -24,7 +24,7 @@ function Regions() {
             <div className="populated-detail">
 
                 <div className="reg-bot">
-                    <h3><span className="index">{index + 1}.</span>{country.name.common}</h3>
+                    <h3>{country.name.common}</h3>
                     <p>Capital: {country.capital?.[0] || "NA"}</p>
                     <p>Population: {country.population.toLocaleString()}</p>
                 </div>
