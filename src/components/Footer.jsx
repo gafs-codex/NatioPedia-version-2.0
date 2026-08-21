@@ -11,7 +11,7 @@ function Footer() {
                     <p>Every nation has a story worth telling. Explore the history, culture and people of countries around the world.</p>
                 </div>
 
-                <div className="footer-links">
+                <div className="footer-links end">
                     <h3>Quick Links</h3>
                     <Link to="/">Home</Link>
                     <Link to="/about">About</Link>
